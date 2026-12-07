@@ -1,5 +1,16 @@
 # Changelog
 
+## 3.0.0 (2026-12-07)
+
+First public stable release as `reelbind` (previously pre-released as `mediagist 3.0.0rc1` and `reelbind 3.0.0rc2`).
+
+### Highlights
+
+- **Local-first evidence pipeline:** Single-command `reelbind run` and browser workspace `reelbind serve` supporting macOS (Apple Silicon MLX Whisper + Apple Vision / PaddleOCR), Linux, and Windows (faster-whisper + PaddleOCR).
+- **Resumable & correctable reading view:** `reading-6` deterministic layout with timestamped playback seek, in-place transcript/title revisions, batch find-and-replace with undo, bookmarks, and pinyin term suggestions.
+- **Explicit consent & safety:** Models are never downloaded silently; API keys stay in `secrets.toml` (mode `0600` on macOS/Linux).
+- **M4 blind acceptance:** Passed 3/3 tested Chinese material categories (`slides`, `mixed`, `lecture`); English slide lecture and term-closure remain untested (documented in README Limitations).
+
 ## 3.0.0rc2 (2026-12-03)
 
 ### Changed

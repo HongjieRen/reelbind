@@ -20,7 +20,7 @@ notes they can trust, rather than a general note-taking app.
 - **Correctable.** Revisions are stored by stable identity (source + time), so they
   survive re-transcription and rebuilds; stale ones are flagged, never silently applied.
 
-> **Status: 3.0 pre-release.** The reading view is the main product. Blind
+> **Status: 3.0.0.** The reading view is the main product. Blind
 > acceptance for 3.0 passed all 3 tested Chinese material types (`slides`,
 > `mixed`, and `lecture`); an English slide lecture has not been human-tested yet.
 > Semantic (model-written) notes are **experimental** and have not been checked by
@@ -61,8 +61,7 @@ Python 3.10 or newer and [ffmpeg](https://ffmpeg.org) are required.
 pipx install "reelbind[asr,ocr]"      # or: uv tool install "reelbind[asr,ocr]"
 ```
 
-Until 3.0.0 is out, add `--pip-args=--pre` to pipx (or `--prerelease=allow` to uv)
-to get the release candidate, or install from a clone: `pipx install ".[asr,ocr]"`.
+Or install from a clone: `pipx install ".[asr,ocr]"`.
 
 Extras: `asr` installs Whisper turbo (MLX on Apple Silicon, faster-whisper elsewhere),
 `ocr` installs PaddleOCR, `terms` adds pinyin-based term suggestions. Without `asr`

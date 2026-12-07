@@ -17,7 +17,7 @@ reelbind 按画面变化和讲话内容切分本地视频，生成阅读版：�
 - **可以纠错。** 修订按稳定身份（来源 + 时间）保存，重新转写或重建后仍然有效；
   原文变了的修订会标为过期，不会被静默套用。
 
-> **状态：3.0 预发布。** 阅读版是主线产品。3.0 的盲测验收已在 3 类中文素材
+> **状态：3.0.0。** 阅读版是主线产品。3.0 的盲测验收已在 3 类中文素材
 > （纯 PPT 课程、讲者与大屏交替、密集讲解/翻页）上全部通过；英文 PPT 讲座尚未做
 > 人工实测。语义整理版（由模型撰写）是**实验功能**，内容质量还没有经过人工核对。
 > 见[当前限制](#当前限制)。
@@ -55,8 +55,7 @@ PaddleOCR（ARM，Python 3.13）；Windows 只在 CI 里跑过自动测试，没
 pipx install "reelbind[asr,ocr]"      # 或：uv tool install "reelbind[asr,ocr]"
 ```
 
-3.0.0 正式发布前，要安装候选版，pipx 加 `--pip-args=--pre`（uv 加
-`--prerelease=allow`），或从源码目录安装：`pipx install ".[asr,ocr]"`。
+也可从源码目录安装：`pipx install ".[asr,ocr]"`。
 
 可选组件：`asr` 安装 Whisper turbo（Apple Silicon 上用 MLX，其他平台用
 faster-whisper），`ocr` 安装 PaddleOCR，`terms` 增加基于拼音的术语建议。不装 `asr`

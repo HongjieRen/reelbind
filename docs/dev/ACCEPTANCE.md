@@ -889,3 +889,7 @@ M5 第 1 项在 macOS Apple Silicon 上的无缓存首装（含真实语音识�
 2. 角落画中画讲师小窗的局部微动会触发 `32×32` 分块 `1%` 阈值，导致同一页 PPT 被降级为无主图并在 `additional` 重复出现多张缩略图（`m4-slides-rl` `slide_0009`）。
 3. PPT 逐行动画的中间态与最终完整态各自独立成帧，未自动合并（`m4-slides-rl` `slide_0001–0004`）。
 4. `talk` 预设（20s 周期 + 0.45 阈值）在白底快翻页或镜头快切场景易在间隔内漏翻页，并在无主图节中重复同一机位（`m4-mixed-roadshow` `slide_0006`）。
+
+## 3.0.0rc2 macOS PyPI 干净安装复测与 3.0.0 发布（2026-12-07）
+
+- **PyPI `3.0.0rc2` 干净安装复测**：在 `macOS-27.2.1-arm64-arm-64bit`（Python 3.12.11）上运行 `.venv/bin/python scripts/clean_install_check.py --spec "reelbind[asr,ocr]" --pre --workdir .work/clean-install-pypi-rc2`，全部 15 项检查通过（`create venv`、`pip install` 137.8s、`doctor` 14.2s、`run --subtitles`、`re-run resumes`、`run --asr none`、`revisions replace`、`export`、`verify`、`reading.html written`、`OCR asks before downloading`、`serve`，且 `hf` 与 `.paddlex/official_models` 保持为空）。摘要见 `.work/clean-install-pypi-rc2/summary.md`。
